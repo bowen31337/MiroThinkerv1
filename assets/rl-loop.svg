@@ -1,0 +1,6 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <path d="M200 50 A100 100 0 1 1 200 250 A100 100 0 1 1 200 50" fill="none" stroke="#2563EB" stroke-width="4" stroke-dasharray="10,5" />
+  <polygon points="200,40 220,50 200,60" fill="#2563EB" />
+  <circle cx="200" cy="150" r="40" fill="#10B981" opacity="0.2" />
+  <text x="200" y="155" font-family="Inter, sans-serif" font-size="14" font-weight="bold" fill="#065f46" text-anchor="middle">RL Loop</text>
+</svg>
